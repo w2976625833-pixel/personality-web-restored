@@ -1,0 +1,25 @@
+{
+  "name": "人格测试",
+  "short_name": "人格测试",
+  "description": "30道题测出你的 MBTI 人格类型。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#1767ff",
+  "theme_color": "#1767ff",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/app/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/app/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
